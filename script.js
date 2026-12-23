@@ -9,7 +9,7 @@
     // Auto-tag common repeating elements so we don't need to hand-edit every node
     document
       .querySelectorAll(
-        ".project-card, main .cert-card, .skills-list, .intro-box, #Projects > ul, #Certifications > ul"
+        ".project-card, .skills-list, .intro-box, #Projects > ul"
       )
       .forEach((el) => el.setAttribute("data-reveal", ""));
 
