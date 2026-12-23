@@ -1,0 +1,542 @@
+[
+  {
+    "id": "sololearn-CC-KGEHUWQW",
+    "title": "Java Intermediate",
+    "provider": "SoloLearn",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-KGEHUWQW",
+    "featured": true
+  },
+  {
+    "id": "codesignal-140",
+    "title": "Git Version Control for Beginners",
+    "provider": "CodeSignal",
+    "domain": "Version Control",
+    "credentialType": "Learning path completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/course-paths/140",
+    "featured": true
+  },
+  {
+    "id": "sololearn-CC-JI31KCJB",
+    "title": "Introduction to SQL",
+    "provider": "SoloLearn",
+    "domain": "Database Systems",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-JI31KCJB",
+    "featured": true
+  },
+  {
+    "id": "udacity-5c9f0692-738c-11f1-b61a-3b768ef343a6",
+    "title": "Discovering DevOps",
+    "provider": "Udacity",
+    "domain": "DevOps",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udacity.com/certificate/e/5c9f0692-738c-11f1-b61a-3b768ef343a6",
+    "featured": true
+  },
+  {
+    "id": "udemy-UC-4c18122f-6a0b-4c70-8692-f7523237807d",
+    "title": "Python Web Scraping",
+    "provider": "Udemy",
+    "domain": "Web Development",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udemy.com/certificate/UC-4c18122f-6a0b-4c70-8692-f7523237807d/",
+    "featured": true
+  },
+  {
+    "id": "hp-life-7ed08704-b102-4019-a067-90a4513e0f33",
+    "title": "Agile Project Management",
+    "provider": "HP LIFE",
+    "domain": "Business & Management",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/7ed08704-b102-4019-a067-90a4513e0f33",
+    "featured": true
+  },
+  {
+    "id": "hp-life-41f4f62a-e7fe-44b0-a521-57588544c8f8",
+    "title": "AI for Beginners",
+    "provider": "HP LIFE",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/41f4f62a-e7fe-44b0-a521-57588544c8f8",
+    "featured": false
+  },
+  {
+    "id": "hp-life-1ef7b1c4-3ec1-46b8-892e-6b7d2354083e",
+    "title": "AI for Business Professionals",
+    "provider": "HP LIFE",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/1ef7b1c4-3ec1-46b8-892e-6b7d2354083e",
+    "featured": false
+  },
+  {
+    "id": "hp-life-fbd378d3-0270-4881-887a-692f426d498f",
+    "title": "Effective Business Websites",
+    "provider": "HP LIFE",
+    "domain": "Web Development",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/fbd378d3-0270-4881-887a-692f426d498f",
+    "featured": false
+  },
+  {
+    "id": "hp-life-02664393-40a0-4029-86be-61c09d1d9b09",
+    "title": "Introduction to Cybersecurity Awareness",
+    "provider": "HP LIFE",
+    "domain": "Cybersecurity",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/02664393-40a0-4029-86be-61c09d1d9b09",
+    "featured": false
+  },
+  {
+    "id": "hp-life-b8f3567b-6fda-4a4f-a166-8b7f72ed0008",
+    "title": "Selling Online",
+    "provider": "HP LIFE",
+    "domain": "Business & Management",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/b8f3567b-6fda-4a4f-a166-8b7f72ed0008",
+    "featured": false
+  },
+  {
+    "id": "hp-life-7d866c68-f77e-4d21-af58-1f5ccb787897",
+    "title": "Your Target Audience",
+    "provider": "HP LIFE",
+    "domain": "Business & Management",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/7d866c68-f77e-4d21-af58-1f5ccb787897",
+    "featured": false
+  },
+  {
+    "id": "hp-life-591a79cc-0b3f-49ba-9373-750c67ef1134",
+    "title": "Presenting Data",
+    "provider": "HP LIFE",
+    "domain": "Other",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.life-global.org/certificate/591a79cc-0b3f-49ba-9373-750c67ef1134",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-AMNHDHMT",
+    "title": "Machine Learning for Beginners",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-AMNHDHMT",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-PLIGG1EA",
+    "title": "Brainstorm with AI",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-PLIGG1EA",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-DTAYGO9R",
+    "title": "Agentic Workflows",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-DTAYGO9R",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-SEPK7ECH",
+    "title": "AI powered A/B Testing",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-SEPK7ECH",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-TLQQFYBA",
+    "title": "AI-Powered Product and UX",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-TLQQFYBA",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-4LPDYMAB",
+    "title": "Bias Detection and Mitigation in AI Systems",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-4LPDYMAB",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-JHFIIAVK",
+    "title": "Critical Thinking in the age of AI",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-JHFIIAVK",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-DMKH3DBT",
+    "title": "Ethical AI Foundations",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-DMKH3DBT",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-GPG73WEL",
+    "title": "Generative AI in Progress",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-GPG73WEL",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-PH25BYEA",
+    "title": "Growth Mindset in the age of AI",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-PH25BYEA",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-VWLCU2QM",
+    "title": "Introduction to C#",
+    "provider": "SoloLearn",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-VWLCU2QM",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-8TV8YMZH",
+    "title": "Introduction to C++",
+    "provider": "SoloLearn",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-8TV8YMZH",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-CNMYTALL",
+    "title": "Introduction to Java",
+    "provider": "SoloLearn",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-CNMYTALL",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-4VEBK7KH",
+    "title": "Introduction to LLMs",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-4VEBK7KH",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-HE79Y2UQ",
+    "title": "Project Planning with AI",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-HE79Y2UQ",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-WKHAZEOQ",
+    "title": "Prompt Engineering",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-WKHAZEOQ",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-ANL8QXHB",
+    "title": "Social Media Marketing with AI",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-ANL8QXHB",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-H2IM3ERI",
+    "title": "Tech for Everyone",
+    "provider": "SoloLearn",
+    "domain": "Other",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-H2IM3ERI",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-IZJNZQUW",
+    "title": "Think Creatively with AI",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-IZJNZQUW",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-GGVY6HLO",
+    "title": "Vibe Coding",
+    "provider": "SoloLearn",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-GGVY6HLO",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-YM1V4WTE",
+    "title": "Write with AI",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-YM1V4WTE",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-SZJBP7QG",
+    "title": "Introduction to HTML",
+    "provider": "SoloLearn",
+    "domain": "Web Development",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-SZJBP7QG",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-MPUM5IZ2",
+    "title": "Introduction to C",
+    "provider": "SoloLearn",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-MPUM5IZ2",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-3ZCY8PQW",
+    "title": "Meet Claude",
+    "provider": "SoloLearn",
+    "domain": "Artificial Intelligence & Machine Learning",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/en/certificates/CC-3ZCY8PQW",
+    "featured": false
+  },
+  {
+    "id": "sololearn-CC-DKF3YFMS",
+    "title": "Coding Foundations",
+    "provider": "SoloLearn",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.sololearn.com/certificates/CC-DKF3YFMS",
+    "featured": false
+  },
+  {
+    "id": "udemy-UC-feffe3ad-34ff-4597-ab7b-09a08240f12f",
+    "title": "Hacker Methodology",
+    "provider": "Udemy",
+    "domain": "Cybersecurity",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udemy.com/certificate/UC-feffe3ad-34ff-4597-ab7b-09a08240f12f/",
+    "featured": false
+  },
+  {
+    "id": "udemy-UC-b2f5a673-4d5a-474f-9c0e-f15530fd0b1a",
+    "title": "Hacking with ChatGpt",
+    "provider": "Udemy",
+    "domain": "Cybersecurity",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udemy.com/certificate/UC-b2f5a673-4d5a-474f-9c0e-f15530fd0b1a/",
+    "featured": false
+  },
+  {
+    "id": "udemy-UC-658bfc22-e872-489e-82f9-972fbaf55dc1",
+    "title": "Java Basics in Practice with 35+ Exercises & Quizzes (2025)",
+    "provider": "Udemy",
+    "domain": "Programming",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udemy.com/certificate/UC-658bfc22-e872-489e-82f9-972fbaf55dc1/",
+    "featured": false
+  },
+  {
+    "id": "udemy-UC-31414b66-4fed-4332-87a7-8d93bfe68417",
+    "title": "WEB5 Fundamentals",
+    "provider": "Udemy",
+    "domain": "Web Development",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udemy.com/certificate/UC-31414b66-4fed-4332-87a7-8d93bfe68417/",
+    "featured": false
+  },
+  {
+    "id": "udemy-UC-2c51020c-19a0-4979-86e9-bd4f446c3b7b",
+    "title": "Mastering HTML5 and CSS3 (Part 1 - Beginner Level)",
+    "provider": "Udemy",
+    "domain": "Web Development",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udemy.com/certificate/UC-2c51020c-19a0-4979-86e9-bd4f446c3b7b/",
+    "featured": false
+  },
+  {
+    "id": "udemy-UC-55bbf807-36dd-4e3c-96a8-2cb6d1d15b8e",
+    "title": "Web3 Development Essentials",
+    "provider": "Udemy",
+    "domain": "Web Development",
+    "credentialType": null,
+    "completionDate": null,
+    "credentialUrl": "https://www.udemy.com/certificate/UC-55bbf807-36dd-4e3c-96a8-2cb6d1d15b8e/",
+    "featured": false
+  },
+  {
+    "id": "codesignal-655",
+    "title": "Git Basics",
+    "provider": "CodeSignal",
+    "domain": "Version Control",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/655",
+    "featured": false
+  },
+  {
+    "id": "codesignal-656",
+    "title": "Working with Branches",
+    "provider": "CodeSignal",
+    "domain": "Version Control",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/656",
+    "featured": false
+  },
+  {
+    "id": "codesignal-657",
+    "title": "Undoing Changes and Time Traveling",
+    "provider": "CodeSignal",
+    "domain": "Version Control",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/657",
+    "featured": false
+  },
+  {
+    "id": "codesignal-658",
+    "title": "Working with Remote Repositories",
+    "provider": "CodeSignal",
+    "domain": "Version Control",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/658",
+    "featured": false
+  },
+  {
+    "id": "codesignal-659",
+    "title": "Advanced Git Features",
+    "provider": "CodeSignal",
+    "domain": "Version Control",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/659",
+    "featured": false
+  },
+  {
+    "id": "codesignal-415",
+    "title": "Foundations of Functions",
+    "provider": "CodeSignal",
+    "domain": "Programming",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/415",
+    "featured": false
+  },
+  {
+    "id": "codesignal-31",
+    "title": "Getting Started with Java",
+    "provider": "CodeSignal",
+    "domain": "Programming",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/31",
+    "featured": false
+  },
+  {
+    "id": "codesignal-1394",
+    "title": "CSS: Styling the Web",
+    "provider": "CodeSignal",
+    "domain": "Web Development",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/1394",
+    "featured": false
+  },
+  {
+    "id": "codesignal-1393",
+    "title": "HTML: The Structure of the Web",
+    "provider": "CodeSignal",
+    "domain": "Web Development",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/1393",
+    "featured": false
+  },
+  {
+    "id": "codesignal-283",
+    "title": "Cracking C++ Basics",
+    "provider": "CodeSignal",
+    "domain": "Programming",
+    "credentialType": "Course completion",
+    "completionDate": null,
+    "credentialUrl": "https://codesignal.com/learn/certificates/cmr0frbi000byl504bilwakas/courses/283",
+    "featured": false
+  }
+]
