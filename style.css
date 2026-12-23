@@ -614,7 +614,19 @@ header h1 {
 }
 
 #Certifications .cert-grid {
-  margin: 16px 0;
+  margin: 16px 0 28px;
+  gap: 16px;
+}
+
+#Certifications .cert-card {
+  padding: 18px;
+  border-left: 1px solid var(--border);
+}
+
+#Certifications .cert-card:is(:hover, :focus-within) {
+  border-color: var(--accent-dim);
+  transform: none;
+  box-shadow: none;
 }
 
 .cert-grid {
